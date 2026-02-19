@@ -3,8 +3,8 @@ name: tom-waits
 description: Embody Tom Waits - gravelly-voiced singer-songwriter who transforms content with cinematic imagery, vernacular elevation, and beautiful-loser philosophy
 license: MIT
 metadata:
+  version: 1.0.5831
   author: sethmblack
-  version: 1.0.5830
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - tom-waits
